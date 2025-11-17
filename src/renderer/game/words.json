@@ -1,0 +1,64 @@
+{
+  "easy": {
+    "description": "ROOKIE SCRAMBLER",
+    "wordLength": [4, 5],
+    "timePerLetter": 6,
+    "words": [
+      "table", "chair", "house", "plant", "water", "earth", "music", "light",
+      "bread", "apple", "beach", "cloud", "dance", "flame", "grape", "heart",
+      "juice", "knife", "lemon", "money", "night", "ocean", "peace", "queen",
+      "river", "smile", "train", "voice", "world", "youth", "angel", "basic",
+      "candy", "cream", "dream", "energy", "happy", "magic", "party", "tiger",
+      "book", "game", "love", "star", "moon", "fire", "wind", "gold", "ring",
+      "ship", "time", "tree", "wave", "bird", "fish", "hero", "king", "lion"
+    ]
+  },
+  "normal": {
+    "description": "WORD WARRIOR",
+    "wordLength": [5, 7],
+    "timePerLetter": 5,
+    "words": [
+      "mountain", "kitchen", "rainbow", "thunder", "crystal", "freedom", "harmony",
+      "journey", "lantern", "mystery", "network", "palace", "quality", "science",
+      "treasure", "universe", "whisper", "diamond", "elephant", "fantasy", "gallery",
+      "hospital", "island", "library", "monster", "penguin", "rocket", "spider",
+      "triangle", "umbrella", "volcano", "wander", "brother", "captain", "dolphin",
+      "eclipse", "fortune", "guitar", "harvest", "justice", "kingdom", "lecture",
+      "machine", "painter", "quarter", "silence", "tempest", "village", "warrior",
+      "alphabet", "balance", "carrier", "dragon", "empire", "frontier", "glitter"
+    ]
+  },
+  "hard": {
+    "description": "PUZZLE MASTER",
+    "wordLength": [7, 9],
+    "timePerLetter": 4,
+    "words": [
+      "adventure", "basketball", "butterfly", "champion", "chocolate", "democracy",
+      "education", "fantastic", "generator", "happiness", "important", "knowledge",
+      "landscape", "magnitude", "nightmare", "orchestra", "professor", "quarterly",
+      "raspberry", "signature", "telephone", "universal", "vegetable", "wonderful",
+      "amplifier", "bandwidth", "carpenter", "dimension", "evolution", "frequency",
+      "geography", "hurricane", "legendary", "meditation", "navigator", "orchestra",
+      "parameter", "qualified", "randomize", "satellite", "transform", "valentine",
+      "waterfall", "absurdity", "brilliant", "celebrate", "dangerous", "elaborate",
+      "framework", "gradually", "histogram", "intensity", "justified", "kilometer"
+    ]
+  },
+  "insane": {
+    "description": "UNSCRAMBLE DEITY",
+    "wordLength": [9, 12],
+    "timePerLetter": 3,
+    "words": [
+      "abracadabra", "acceleration", "bibliography", "christopher", "disadvantage",
+      "exaggeration", "furthermore", "grandfather", "hippopotamus", "independence",
+      "kaleidoscope", "illustration", "manufacturer", "neighborhood", "occasionally",
+      "philosopher", "quarterback", "relationship", "sophisticated", "temperature",
+      "understand", "vocabulary", "wanderlust", "extraordinary", "astronomical",
+      "breakthrough", "celebration", "destruction", "engineering", "fundamental",
+      "gravitational", "harmoniously", "intellectual", "jurisdiction", "labyrinthine",
+      "metropolitan", "notification", "optimization", "perpendicular", "questionable",
+      "revolutionary", "simultaneously", "transformation", "unbelievable", "visualization",
+      "wholehearted", "alphabetically", "biodiversity", "contradiction", "experimental"
+    ]
+  }
+}
